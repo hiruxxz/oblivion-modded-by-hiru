@@ -1,11 +1,10 @@
 --[[
-    OblivionUI - modded by hiru (not official)
+    OblivionUI - not official (modded by hiru)
     Themes: Dark Gray, Windows XP, Black
     Sizes: Small, Medium, Large
-    Real-time AutoSave config: OblivionUI/Config_OB.json
-    Toggle key: Left Control
-    Paste and run. The demo tab ("Main") is at the bottom - edit or remove it.
-    Oblivion Modded - Version 1.01
+    Disclaimer: I do not own OblivionUI, this is a modified version of it.
+    For official OblivionUI visit:
+    https://github.com/Twrrex/OblivionUI
 ]]
 
 local Players = game:GetService("Players")
@@ -221,7 +220,7 @@ end
 ------------------------------------------------------------------
 function OblivionUI:CreateWindow(opts)
     opts = opts or {}
-    local title = opts.Title or "OblivionUI (modded by hiru)"
+    local title = opts.Title or "OblivionUI"
 
     -- remove old instance if re-executed
     local parentGui = getGuiParent()
